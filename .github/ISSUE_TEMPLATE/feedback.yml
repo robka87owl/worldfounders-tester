@@ -1,0 +1,50 @@
+name: Feedback zur Testversion
+description: Fehler, Absturz, Balancing, Bedienung oder Idee melden (am einfachsten direkt im Spiel mit F8)
+title: "[Feedback] "
+labels: ["feedback", "testversion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke fürs Testen! Am einfachsten meldest du direkt im Spiel mit **F8**: Dann sind Version und Systemdaten schon eingetragen.
+        **Achtung: Issues sind öffentlich.** Schreib keine persönlichen Daten hinein.
+  - type: input
+    id: art
+    attributes:
+      label: Art
+      description: Fehler / Absturz, Balancing, Bedienung, Grafik, Idee / Wunsch, Lob, Sonstiges
+      placeholder: Fehler / Absturz
+    validations:
+      required: true
+  - type: textarea
+    id: beschreibung
+    attributes:
+      label: Beschreibung
+      description: Was hast du gemacht, was ist passiert, was hättest du erwartet?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Steht unten rechts im Spiel, z. B. "Testversion 0.3.0.4 (8e3f663, 2026-12-13)"
+    validations:
+      required: true
+  - type: textarea
+    id: partie
+    attributes:
+      label: Partie
+      description: Staat, Datum, Seed (trägt das Spiel bei F8 selbst ein)
+      render: text
+  - type: textarea
+    id: system
+    attributes:
+      label: System
+      description: Betriebssystem, Grafikkarte usw. (trägt das Spiel bei F8 selbst ein)
+      render: text
+  - type: markdown
+    attributes:
+      value: |
+        ### Feedback-Paket anhängen
+        Das Spiel hat beim Melden eine Datei `Feedback_….zip` gespeichert und den Ordner geöffnet.
+        **Zieh die ZIP-Datei unten in das Feld „Beschreibung“**, sie enthält Bildschirmfoto, Spielstand und Protokolle.

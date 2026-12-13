@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Anleitung zur Testversion
+    url: https://github.com/robka87owl/worldfounders-tester#readme
+    about: Download, Installation, Updates und Feedback

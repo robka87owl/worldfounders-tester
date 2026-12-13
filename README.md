@@ -80,10 +80,18 @@ Drück im Spiel jederzeit **F8** (oder *Feedback geben* im Menü):
 
 1. Art auswählen (Fehler, Balancing, Bedienung, Grafik, Idee, Lob, Sonstiges) und beschreiben, was dir aufgefallen ist.
    Bei Fehlern hilft: *Was hast du gemacht? Was ist passiert? Was hättest du erwartet?*
-2. **„Feedback speichern“** legt ein ZIP-Paket an mit deinem Text, einem Bildschirmfoto, dem aktuellen
-   Spielstand und den Protokolldateien (jeweils abwählbar). Der Pfad wird in die Zwischenablage kopiert,
-   „Ordner öffnen“ zeigt die Datei.
-3. **Schick die ZIP-Datei an den Kontakt, von dem du den Download-Link bekommen hast.**
+2. **„Auf GitHub melden“**: Das Spiel speichert ein Feedback-Paket (ZIP mit Bildschirmfoto, Spielstand und
+   Protokollen, jeweils abwählbar) und öffnet im Browser ein **vorausgefülltes Issue** hier im Repository:
+   Titel, Beschreibung, Version, Partie und Systemdaten sind schon eingetragen. Daneben öffnet sich der Ordner
+   mit der ZIP-Datei.
+3. **Zieh die ZIP-Datei in das Feld „Beschreibung“** und klick auf **„Create“**. Fertig!
+
+Dafür brauchst du ein (kostenloses) GitHub-Konto. **Issues sind öffentlich**: Schreib keine persönlichen Daten
+hinein. Das Spiel entfernt deinen Benutzernamen und Benutzerordner aus den Protokollen im Paket.
+
+Ohne GitHub-Konto: **„Nur speichern“** legt nur das ZIP-Paket an. Schick es dann an den Kontakt, von dem du den
+Download-Link bekommen hast. Du kannst ein Issue auch ohne Spiel über
+[Neues Issue](https://github.com/robka87owl/worldfounders-tester/issues/new/choose) anlegen.
 
 Es wird **nichts automatisch versendet**. Ist das Spiel abgestürzt, fragt es dich beim nächsten Start,
 ob du dazu Feedback geben möchtest.
