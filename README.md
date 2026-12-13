@@ -1,1 +1,119 @@
-# worldfounders-tester
+# Worldfounders · Testversion
+
+**Worldfounders** ist eine Aufbau- und Staatensimulation auf einem 3D-Globus von *Robkas Playable Studio*.
+Ab dem Jahr 1650 landen deine Pioniere auf einer unbekannten, unbewohnten Welt, nur mit dem, was ihre
+Schiffe tragen. Du erkundest das Land, besiedelst Region um Region, baust Siedlungen zu Städten aus,
+forschst und formst aus der Kolonie einen eigenen Staat, neben anderen Siedlerstaaten, mit denen du
+handelst und verhandelst.
+
+Hier gibt es die **Testversion für Spieletester**. Das Spiel ist in einem frühen Entwicklungsstand:
+Fehler, fehlende Inhalte und unausgewogene Werte sind normal, und genau dafür brauchen wir deine
+Rückmeldung. Dieses Repository enthält nur die Installationsdateien, keinen Quellcode.
+
+> Bitte gib die Testversion nicht weiter und veröffentliche keine Bilder oder Videos ohne Absprache.
+
+## Download
+
+**[➜ Neueste Testversion herunterladen](https://github.com/robka87owl/worldfounders-tester/releases/latest)**
+
+Unter *Assets* findest du:
+
+| Datei | System |
+|---|---|
+| `Worldfounders-<version>-setup.exe` | Windows 10/11 (64 Bit) |
+| `Worldfounders-<version>-linux.tar.gz` | Linux (64 Bit) |
+
+## Installation
+
+### Windows
+
+1. `Worldfounders-<version>-setup.exe` herunterladen und starten.
+2. Das Setup ist noch nicht signiert. Falls Windows SmartScreen warnt: **„Weitere Informationen“ → „Trotzdem ausführen“**.
+3. Das Spiel wird für deinen Benutzer installiert, Administratorrechte sind nicht nötig
+   (Ordner `%LOCALAPPDATA%\Programs\Worldfounders Testversion`).
+4. Start über das Startmenü oder die Desktop-Verknüpfung **„Worldfounders Testversion“**.
+
+Deinstallieren: *Einstellungen → Apps → Worldfounders Testversion* oder im Startmenü
+„Worldfounders Testversion entfernen“. Deine Spielstände bleiben dabei erhalten.
+
+### Linux
+
+```sh
+tar xzf Worldfounders-<version>-linux.tar.gz
+cd Worldfounders-Testversion-<version>
+./install.sh
+```
+
+Danach steht **„Worldfounders Testversion“** im Anwendungsmenü. Ohne Installation geht auch
+`./Worldfounders.x86_64`. Entfernen: `~/.local/share/worldfounders-testversion/install.sh --remove`.
+
+### Systemvoraussetzungen
+
+- 64-Bit-Windows 10/11 oder ein aktuelles 64-Bit-Linux
+- Grafikkarte mit **Vulkan**-Unterstützung (die meisten Karten ab etwa 2016) und aktuellem Treiber
+- 8 GB Arbeitsspeicher empfohlen, ca. 400 MB Speicherplatz
+- Keine weitere Software nötig (.NET und die Engine sind enthalten)
+
+## Updates
+
+Beim Start prüft die Testversion, ob es hier eine neuere Version gibt. Dabei wird nur die öffentliche
+Versionsliste dieses Repositories abgefragt, es werden **keine Daten über dich** übertragen.
+
+- **Windows:** „Jetzt installieren“ lädt das Setup, beendet das Spiel, aktualisiert es und startet es neu.
+- **Linux:** Der Dialog öffnet die Download-Seite, das neue Paket installierst du wieder mit `./install.sh`.
+- Mit „Diese Version überspringen“ wirst du erst bei der nächsten Version wieder gefragt.
+  Von Hand prüfen: *Hauptmenü → Über das Spiel → Nach Updates suchen*.
+
+Deine Spielstände bleiben bei Updates erhalten. Spielstände älterer Testversionen können nach größeren
+Änderungen allerdings unbrauchbar werden.
+
+## Feedback geben
+
+Drück im Spiel jederzeit **F8** (oder *Feedback geben* im Menü):
+
+1. Art auswählen (Fehler, Balancing, Bedienung, Grafik, Idee, Lob, Sonstiges) und beschreiben, was dir aufgefallen ist.
+   Bei Fehlern hilft: *Was hast du gemacht? Was ist passiert? Was hättest du erwartet?*
+2. **„Feedback speichern“** legt ein ZIP-Paket an mit deinem Text, einem Bildschirmfoto, dem aktuellen
+   Spielstand und den Protokolldateien (jeweils abwählbar). Der Pfad wird in die Zwischenablage kopiert,
+   „Ordner öffnen“ zeigt die Datei.
+3. **Schick die ZIP-Datei an den Kontakt, von dem du den Download-Link bekommen hast.**
+
+Es wird **nichts automatisch versendet**. Ist das Spiel abgestürzt, fragt es dich beim nächsten Start,
+ob du dazu Feedback geben möchtest.
+
+## Wo liegen meine Dateien?
+
+| | Windows | Linux |
+|---|---|---|
+| Ordner | `%APPDATA%\Godot\app_userdata\Worldfounders` | `~/.local/share/godot/app_userdata/Worldfounders` |
+| `saves/` | Spielstände | |
+| `feedback/` | deine Feedback-Pakete | |
+| `logs/` | Protokolle (`godot.log`) und Absturzberichte | |
+| `screenshots/` | Bildschirmfotos (F12) | |
+
+## Steuerung
+
+| Taste | Funktion |
+|---|---|
+| Linke Maustaste | auswählen |
+| Maus ziehen · Mausrad · Q/E | Globus drehen · zoomen |
+| Leertaste | Pause |
+| + / − | Spieltempo |
+| 1–4 | Kartenmodus (Gelände, Provinzen, Höhe, Temperatur) |
+| F5 / F9 | Schnellspeichern / -laden |
+| **F8** | **Feedback** |
+| F12 | Bildschirmfoto |
+| Esc | Menü |
+
+## Bekannte Einschränkungen
+
+- Früher Prototyp („Wirtschaft und Forschung“): Politik, Konflikte, Multiplayer und spätere Epochen fehlen noch.
+- Balancing ist ein erster Wurf, z. B. werden Erz und Tuch früh knapp.
+- Nur auf Deutsch, noch ohne Musik und Ton.
+- Kein Steam, keine Erfolge, keine Cloud-Spielstände.
+- Setup und Programm sind nicht signiert (SmartScreen-Warnung unter Windows).
+- Kein macOS.
+
+Danke fürs Testen und viel Spaß beim Gründen!
+
+*© 2026 Robkas Playable Studio · Worldfounders ist ein Arbeitstitel. Erstellt mit der [Godot Engine](https://godotengine.org) (MIT-Lizenz).*
