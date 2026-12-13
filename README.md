@@ -1,5 +1,12 @@
 # Worldfounders · Testversion
 
+> [!WARNING]
+> **Dies ist eine Testversion, nicht das fertige Spiel.**
+> Worldfounders befindet sich mitten in der Entwicklung. Die Testversion ist unfertig, kann Fehler und
+> Abstürze enthalten, Inhalte fehlen oder ändern sich noch, und **Spielstände können bei Updates
+> unbrauchbar werden oder verloren gehen**. Sie dient ausschließlich zum Testen und für dein Feedback
+> und entspricht nicht dem späteren Spiel.
+
 **Worldfounders** ist eine Aufbau- und Staatensimulation auf einem 3D-Globus von *Robkas Playable Studio*.
 Ab dem Jahr 1650 landen deine Pioniere auf einer unbekannten, unbewohnten Welt, nur mit dem, was ihre
 Schiffe tragen. Du erkundest das Land, besiedelst Region um Region, baust Siedlungen zu Städten aus,
