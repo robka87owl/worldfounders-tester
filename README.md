@@ -122,12 +122,18 @@ ob du dazu Feedback geben möchtest.
 
 ## Bekannte Einschränkungen
 
-- Früher Prototyp („Wirtschaft und Forschung“): Politik, Konflikte, Multiplayer und spätere Epochen fehlen noch.
-- Balancing ist ein erster Wurf, z. B. werden Erz und Tuch früh knapp.
+- Früher Prototyp („Politik und Gesellschaft“, ab Version 0.4): Konflikte und Kriege, Multiplayer, der Zusammenschluss mehrerer Staaten und Epochen nach der Manufakturzeit fehlen noch.
+- Balancing ist ein erster Wurf, z. B. wächst die Bevölkerung über Jahrzehnte sehr stark.
 - Nur auf Deutsch, noch ohne Musik und Ton.
 - Kein Steam, keine Erfolge, keine Cloud-Spielstände.
 - Setup und Programm sind nicht signiert (SmartScreen-Warnung unter Windows).
 - Kein macOS.
+
+## Hinweis zur Entwicklung
+
+Bei der Entwicklung von Worldfounders kommen KI-gestützte Werkzeuge zum Einsatz.
+
+*AI-assisted tools are used in the development of Worldfounders.*
 
 Danke fürs Testen und viel Spaß beim Gründen!
 
