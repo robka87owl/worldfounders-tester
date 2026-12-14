@@ -89,12 +89,20 @@ Drück im Spiel jederzeit **F8** (oder *Feedback geben* im Menü):
 Dafür brauchst du ein (kostenloses) GitHub-Konto. **Issues sind öffentlich**: Schreib keine persönlichen Daten
 hinein. Das Spiel entfernt deinen Benutzernamen und Benutzerordner aus den Protokollen im Paket.
 
-Ohne GitHub-Konto: **„Nur speichern“** legt nur das ZIP-Paket an. Schick es dann an den Kontakt, von dem du den
-Download-Link bekommen hast. Du kannst ein Issue auch ohne Spiel über
+Ohne GitHub-Konto: **„Nur speichern“** legt nur das ZIP-Paket an. Häng es im Discord in **#bugs-und-feedback** an
+oder schick es an ptest@robkas-playable.com. Du kannst ein Issue auch ohne Spiel über
 [Neues Issue](https://github.com/robka87owl/worldfounders-tester/issues/new/choose) anlegen.
 
 Es wird **nichts automatisch versendet**. Ist das Spiel abgestürzt, fragt es dich beim nächsten Start,
 ob du dazu Feedback geben möchtest.
+
+## Community auf Discord
+
+Auf dem offiziellen Discord-Server erfährst du als Erste von neuen Testversionen (#changelog), kannst Fehler
+melden (#bugs-und-feedback) und Ideen einbringen (#vorschläge): **https://discord.gg/hF5Enb5sC**
+
+Download-Links gibt es nur hier auf GitHub. Schickt dir jemand per Discord-DM einen „Patch“ oder eine Datei,
+öffne sie nicht und melde es.
 
 ## Wo liegen meine Dateien?
 
