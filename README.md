@@ -20,7 +20,7 @@ Hier gibt es die **Testversion für Spieletester**. Das Spiel ist in einem früh
 Fehler, fehlende Inhalte und unausgewogene Werte sind normal, und genau dafür brauchen wir deine
 Rückmeldung. Dieses Repository enthält nur die Installationsdateien, keinen Quellcode.
 
-> Teile gern den Link zu dieser Seite, aber keine eigenen Kopien der Installationsdateien. Bitte veröffentliche keine Bilder oder Videos ohne Absprache.
+> Teile gern den Link zu dieser Seite, aber keine eigenen Kopien der Installationsdateien. Bilder, Videos und Streams sind willkommen. Bitte sag dazu, dass es eine Testversion ist. Details: [Creator-Richtlinie](https://robkas-playable.com/creator-richtlinie/)
 
 ## Download
 
