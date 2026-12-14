@@ -20,6 +20,25 @@ Hier gibt es die **Testversion für Spieletester**. Das Spiel ist in einem früh
 Fehler, fehlende Inhalte und unausgewogene Werte sind normal, und genau dafür brauchen wir deine
 Rückmeldung. Dieses Repository enthält nur die Installationsdateien, keinen Quellcode.
 
+<!-- Pflege: bei jeder neuen Spielversion prüfen (Liste „Neue Version“ in docs/architektur.md, Abschnitt 9, im Spiel-Repo). -->
+## Was drin ist
+
+Stand der Testversion: **Prototyp 6 „Dampfzeit“ (Version 0.6)**. Die Versionsnummer jeder Testversion steht beim
+[Release](https://github.com/robka87owl/worldfounders-tester/releases/latest), was neu ist, zeigt das Spiel nach jedem
+Update unter **„Was ist neu“** (auch im Hauptmenü).
+
+- **Welt:** ein Sternsystem aus einem Seed, eine unbesiedelte Heimatwelt in drei Größen, Wetter und Jahreszeiten,
+  Katastrophen, Tag und Nacht. Nah herangezoomt wird der Globus zur Karte.
+- **Siedeln:** Landung mit 100 Siedlern, kein Mutterland. Die Bevölkerung wächst mit echter Alterspyramide,
+  Siedler ziehen von selbst los, du lenkst nur, wohin. Um wachsende Orte entstehen Umland und Dörfer.
+- **Wirtschaft:** Güterketten bis zu Stahl und Maschinen, Bauten mit Statthalter, Wegenetz von Pfaden bis zur
+  Eisenbahn, Brücken, Fähren und Schiffe, Staatsfinanzen mit Unterhalt.
+- **Forschung und Epochen:** Pionierzeit, Manufakturzeit und Dampfzeit.
+- **Politik und Gesellschaft:** Bevölkerungsgruppen mit Forderungen, Gesetze, Verfassungen, Gliedstaaten,
+  Gesundheit und Seuchen.
+- **Andere Staaten:** bis zu sechs Siedlerstaaten, Verträge, Handel, Staatenbünde.
+- **12 Sprachen** (außer Deutsch und Englisch als Community-Übersetzung), Musik und Klänge von Kowalski Special.
+
 > Teile gern den Link zu dieser Seite, aber keine eigenen Kopien der Installationsdateien. Bilder, Videos und Streams sind willkommen. Bitte sag dazu, dass es eine Testversion ist. Details: [Creator-Richtlinie](https://robkas-playable.com/creator-richtlinie/)
 
 ## Download
@@ -120,7 +139,7 @@ Download-Links gibt es nur hier auf GitHub. Schickt dir jemand per Discord-DM ei
 | `saves/` | Spielstände | |
 | `feedback/` | deine Feedback-Pakete | |
 | `logs/` | Protokolle (`godot.log`) und Absturzberichte | |
-| `screenshots/` | Bildschirmfotos (F12) | |
+| `screenshots/` | Bildschirmfotos (Druck / F10) | |
 
 ## Steuerung
 
@@ -133,7 +152,8 @@ Download-Links gibt es nur hier auf GitHub. Schickt dir jemand per Discord-DM ei
 | 1–4 | Kartenmodus (Gelände, Provinzen, Höhe, Temperatur) |
 | F5 / F9 | Schnellspeichern / -laden |
 | **F8** | **Feedback** |
-| F12 | Bildschirmfoto |
+| L | Tag und Nacht an/aus |
+| Druck / F10 | Bildschirmfoto |
 | Esc | Menü |
 
 ## Datenschutz
@@ -158,9 +178,11 @@ Download-Links gibt es nur hier auf GitHub. Schickt dir jemand per Discord-DM ei
 
 ## Bekannte Einschränkungen
 
-- Früher Prototyp („Politik und Gesellschaft“, ab Version 0.4): Konflikte und Kriege, Multiplayer, der Zusammenschluss mehrerer Staaten und Epochen nach der Manufakturzeit fehlen noch.
-- Balancing ist ein erster Wurf, z. B. wächst die Bevölkerung über Jahrzehnte sehr stark.
-- Nur auf Deutsch, noch ohne Musik und Ton.
+- Früher Prototyp: Konflikte und Kriege, Multiplayer, der Zusammenschluss mehrerer Staaten zu einem Bundesstaat,
+  Epochen nach der Dampfzeit und die Raumfahrt fehlen noch.
+- Balancing ist ein erster Wurf und ändert sich mit fast jeder Version.
+- Spielstände älterer Versionen lassen sich nach größeren Änderungen oft nicht mehr laden (steht dann unter „Was ist neu“).
+- Außer Deutsch und Englisch sind die Sprachen maschinell vorübersetzt.
 - Kein Steam, keine Erfolge, keine Cloud-Spielstände.
 - Setup und Programm sind nicht signiert (SmartScreen-Warnung unter Windows).
 - Kein macOS.
