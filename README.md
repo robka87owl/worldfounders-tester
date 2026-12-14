@@ -99,7 +99,7 @@ ob du dazu Feedback geben möchtest.
 ## Community auf Discord
 
 Auf dem offiziellen Discord-Server erfährst du als Erste von neuen Testversionen (#changelog), kannst Fehler
-melden (#bugs-und-feedback) und Ideen einbringen (#vorschläge): **https://discord.gg/hF5Enb5sC**
+melden (#bugs-und-feedback) und Ideen einbringen (#vorschläge): **https://discord.gg/cDWyt3rHGZ**
 
 Download-Links gibt es nur hier auf GitHub. Schickt dir jemand per Discord-DM einen „Patch“ oder eine Datei,
 öffne sie nicht und melde es.
