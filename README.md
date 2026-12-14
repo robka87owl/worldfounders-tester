@@ -23,7 +23,7 @@ Rückmeldung. Dieses Repository enthält nur die Installationsdateien, keinen Qu
 <!-- Pflege: bei jeder neuen Spielversion prüfen (Liste „Neue Version“ in docs/architektur.md, Abschnitt 9, im Spiel-Repo). -->
 ## Was drin ist
 
-Stand der Testversion: **Prototyp 6 „Dampfzeit“ (Version 0.6)**. Die Versionsnummer jeder Testversion steht beim
+Stand der Testversion: **Prototyp 8 „Entscheidungen“ (Version 0.8)**. Die Versionsnummer jeder Testversion steht beim
 [Release](https://github.com/robka87owl/worldfounders-tester/releases/latest), was neu ist, zeigt das Spiel nach jedem
 Update unter **„Was ist neu“** (auch im Hauptmenü).
 
@@ -36,7 +36,13 @@ Update unter **„Was ist neu“** (auch im Hauptmenü).
 - **Forschung und Epochen:** Pionierzeit, Manufakturzeit und Dampfzeit.
 - **Politik und Gesellschaft:** Bevölkerungsgruppen mit Forderungen, Gesetze, Verfassungen, Gliedstaaten,
   Gesundheit und Seuchen.
-- **Andere Staaten:** bis zu sechs Siedlerstaaten, Verträge, Handel, Staatenbünde.
+- **Andere Staaten:** bis zu sechs Siedlerstaaten, Verträge (bei kühler Beziehung gegen eine Gegenleistung), Handel,
+  Staatenbünde.
+- **Heer und Krieg:** Soldaten aus der Bevölkerung, Wehrverfassung, Krieg mit Kriegszielen, Besetzung, Frieden;
+  Punktestand und wählbares Partie-Ende.
+- **Entscheidungen:** Lagen wie Seuche, Hungersnot, Flüchtlinge oder Tributforderung mit drei Antworten, die alle
+  etwas kosten; Staatsvorhaben für 25 Jahre, Wettläufe gegen die anderen Staaten und eine Verwaltungsgrenze für
+  große Reiche.
 - **12 Sprachen** (außer Deutsch und Englisch als Community-Übersetzung), Musik und Klänge von Kowalski Special.
 
 > Teile gern den Link zu dieser Seite, aber keine eigenen Kopien der Installationsdateien. Bilder, Videos und Streams sind willkommen. Bitte sag dazu, dass es eine Testversion ist. Details: [Creator-Richtlinie](https://robkas-playable.com/creator-richtlinie/)
@@ -146,6 +152,7 @@ Download-Links gibt es nur hier auf GitHub. Schickt dir jemand per Discord-DM ei
 | Taste | Funktion |
 |---|---|
 | Linke Maustaste | auswählen |
+| Rechte Maustaste | ausgewähltem Heer ein Ziel geben (eigene Region halten, feindliche besetzen) |
 | Maus ziehen · Mausrad · Q/E | Globus drehen · zoomen |
 | Leertaste | Pause |
 | + / − | Spieltempo |
@@ -178,7 +185,7 @@ Download-Links gibt es nur hier auf GitHub. Schickt dir jemand per Discord-DM ei
 
 ## Bekannte Einschränkungen
 
-- Früher Prototyp: Konflikte und Kriege, Multiplayer, der Zusammenschluss mehrerer Staaten zu einem Bundesstaat,
+- Früher Prototyp: Flotten und Seekrieg, Multiplayer, der Zusammenschluss mehrerer Staaten zu einem Bundesstaat,
   Epochen nach der Dampfzeit und die Raumfahrt fehlen noch.
 - Balancing ist ein erster Wurf und ändert sich mit fast jeder Version.
 - Spielstände älterer Versionen lassen sich nach größeren Änderungen oft nicht mehr laden (steht dann unter „Was ist neu“).
