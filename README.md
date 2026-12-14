@@ -6,6 +6,9 @@
 > Abstürze enthalten, Inhalte fehlen oder ändern sich noch, und **Spielstände können bei Updates
 > unbrauchbar werden oder verloren gehen**. Sie dient ausschließlich zum Testen und für dein Feedback
 > und entspricht nicht dem späteren Spiel.
+>
+> Diese Testversion entspricht nicht der Verordnung (EU) 2024/2847 (Cyber Resilience Act) und wird nur
+> befristet zu Testzwecken bereitgestellt.
 
 **Worldfounders** ist eine Aufbau- und Staatensimulation auf einem 3D-Globus von *Robkas Playable Studio*.
 Ab dem Jahr 1650 landen deine Pioniere auf einer unbekannten, unbewohnten Welt, nur mit dem, was ihre
@@ -17,7 +20,7 @@ Hier gibt es die **Testversion für Spieletester**. Das Spiel ist in einem früh
 Fehler, fehlende Inhalte und unausgewogene Werte sind normal, und genau dafür brauchen wir deine
 Rückmeldung. Dieses Repository enthält nur die Installationsdateien, keinen Quellcode.
 
-> Bitte gib die Testversion nicht weiter und veröffentliche keine Bilder oder Videos ohne Absprache.
+> Teile gern den Link zu dieser Seite, aber keine eigenen Kopien der Installationsdateien. Bilder, Videos und Streams sind willkommen. Bitte sag dazu, dass es eine Testversion ist. Details: [Creator-Richtlinie](https://robkas-playable.com/creator-richtlinie/)
 
 ## Download
 
@@ -63,8 +66,13 @@ Danach steht **„Worldfounders Testversion“** im Anwendungsmenü. Ohne Instal
 
 ## Updates
 
-Beim Start prüft die Testversion, ob es hier eine neuere Version gibt. Dabei wird nur die öffentliche
-Versionsliste dieses Repositories abgefragt, es werden **keine Daten über dich** übertragen.
+Beim Start prüft die Testversion, ob es hier eine neuere Version gibt. Dabei fragt das Spiel nur die öffentliche
+Versionsliste dieses Repositories bei GitHub ab und sendet keine Daten über dich oder dein Spiel; GitHub sieht dabei
+wie bei jedem Seitenaufruf deine IP-Adresse. Die automatische Prüfung lässt sich unter
+*Hauptmenü → Über das Spiel* abschalten.
+
+Vor der Installation prüft das Spiel, dass das Setup aus diesem Repository stammt und seine Prüfsumme stimmt
+(`SHA256SUMS`, signiert mit `SHA256SUMS.sig`). Passt etwas nicht, wird nichts installiert.
 
 - **Windows:** „Jetzt installieren“ lädt das Setup, beendet das Spiel, aktualisiert es und startet es neu.
 - **Linux:** Der Dialog öffnet die Download-Seite, das neue Paket installierst du wieder mit `./install.sh`.
@@ -127,6 +135,26 @@ Download-Links gibt es nur hier auf GitHub. Schickt dir jemand per Discord-DM ei
 | **F8** | **Feedback** |
 | F12 | Bildschirmfoto |
 | Esc | Menü |
+
+## Datenschutz
+
+- **Update-Prüfung:** Anfrage an GitHub beim Start (siehe oben), abschaltbar.
+- **Spielerzählung:** Nur wenn du beim ersten Start zustimmst, meldet das Spiel höchstens einmal am Tag
+  „eine Testversion ist aktiv“ an robkas-playable.com, ohne Kennung, ohne IP-Speicherung. Änderbar unter *Über das Spiel*.
+- **Feedback (F8):** Das Feedback-Paket bleibt auf deinem PC, bis du es selbst schickst. Benutzername und Pfade
+  werden in den Protokollen unkenntlich gemacht.
+- Sonst überträgt das Spiel nichts. Details: [Datenschutzerklärung](https://robkas-playable.com/datenschutz/).
+
+## Sicherheit
+
+- Sicherheitslücken bitte **vertraulich** melden: [Sicherheitslücke melden](https://github.com/robka87owl/worldfounders-tester/security/advisories/new)
+  oder per E-Mail an info@robkas-playable.com. Ablauf und Zusagen: [SECURITY.md](SECURITY.md).
+- Jede Version enthält `SHA256SUMS` (Prüfsummen), `SHA256SUMS.sig` (Signatur) und eine Softwarestückliste
+  (`*-sbom.cdx.json`). Prüfsumme selbst vergleichen:
+  - Windows (PowerShell): `Get-FileHash .\Worldfounders-<version>-setup.exe -Algorithm SHA256`
+  - Linux: `sha256sum -c SHA256SUMS --ignore-missing`
+- Lade die Testversion nur von dieser Seite. Links oder Dateien aus Kommentaren, Issues oder Direktnachrichten
+  sind nicht von uns, auch wenn sie so aussehen.
 
 ## Bekannte Einschränkungen
 
