@@ -133,6 +133,12 @@ oder schick es an ptest@robkas-playable.com. Du kannst ein Issue auch ohne Spiel
 Es wird **nichts automatisch versendet**. Ist das Spiel abgestürzt, fragt es dich beim nächsten Start,
 ob du dazu Feedback geben möchtest.
 
+**Was passiert mit deiner Meldung?** Neue Issues werden zweimal am Tag gesichtet: Du bekommst einen kurzen
+Kommentar, dass sie angeschaut wird, und sie landet in der
+[Arbeitsliste](https://github.com/robka87owl/worldfounders-tester/issues/11). Dort siehst du, ob sie auf Freigabe
+wartet, bearbeitet wird oder in einer Testversion behoben ist. Ist sie behoben, wird das Issue mit der Version
+geschlossen; tritt der Fehler noch auf, antworte einfach im Issue.
+
 ## Community auf Discord
 
 Auf dem offiziellen Discord-Server erfährst du als Erste von neuen Testversionen (#changelog), kannst Fehler
