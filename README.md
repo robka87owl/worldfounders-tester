@@ -139,6 +139,13 @@ Kommentar, dass sie angeschaut wird, und sie landet in der
 wartet, bearbeitet wird oder in einer Testversion behoben ist. Ist sie behoben, wird das Issue mit der Version
 geschlossen; tritt der Fehler noch auf, antworte einfach im Issue.
 
+## Komplett-Test von A bis Z
+
+Du willst das ganze Spiel einmal gründlich durchtesten? Der Leitfaden **[TESTPLAN.md](TESTPLAN.md)**
+([English](TESTPLAN_EN.md)) führt dich in Etappen von der Installation bis zum Partie-Ende 1950 und zum Mehrspieler,
+mit Häkchen zum Abhaken und Hinweisen, worauf du achten sollst. Am Ende füllst du einmal den
+[Testbericht](https://github.com/robka87owl/worldfounders-tester/issues/new?template=testbericht.yml) aus.
+
 ## Community auf Discord
 
 Auf dem offiziellen Discord-Server erfährst du als Erste von neuen Testversionen (#changelog), kannst Fehler

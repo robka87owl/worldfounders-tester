@@ -1,0 +1,121 @@
+name: Testbericht (Komplett-Test A bis Z)
+description: Gesamteindruck nach dem Komplett-Test laut TESTPLAN.md. Einzelne Fehler bitte weiter mit F8 melden.
+title: "[Testbericht] "
+labels: ["feedback", "testversion", "testbericht"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke, dass du das Spiel einmal ganz durchgetestet hast! Der Leitfaden steht in [TESTPLAN.md](https://github.com/robka87owl/worldfounders-tester/blob/main/TESTPLAN.md) ([English](https://github.com/robka87owl/worldfounders-tester/blob/main/TESTPLAN_EN.md)).
+        Einzelne Fehler meldest du am besten sofort im Spiel mit **F8**. Hier geht es um deinen Gesamteindruck.
+        **Issues sind öffentlich.** Schreib keine persönlichen Daten hinein. *You may answer in English.*
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Steht unten rechts im Spiel, z. B. "Testversion 0.9.0.20"
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: System
+      description: Windows oder Linux, Grafikkarte, Bildschirmauflösung
+    validations:
+      required: true
+  - type: checkboxes
+    id: etappen
+    attributes:
+      label: Geschaffte Etappen
+      description: Was hast du getestet?
+      options:
+        - label: A-F Installation, Menü, Neues Spiel, Landung, Karte, erste Jahre
+        - label: G Wirtschaft
+        - label: H Forschung
+        - label: I Staat und Gesellschaft
+        - label: J Diplomatie
+        - label: K Heer und Krieg
+        - label: L Ruhm
+        - label: M Speichern und Laden
+        - label: N Lange Partie bis 1950
+        - label: O Mehrspieler
+        - label: P-R Sonderfälle, Update, Deinstallation
+  - type: input
+    id: spielzeit
+    attributes:
+      label: Spielzeit
+      description: Wie viele Stunden hast du ungefähr gespielt, bis zu welchem Spieljahr?
+      placeholder: z. B. 8 Stunden, bis 1820
+  - type: dropdown
+    id: gesamt
+    attributes:
+      label: Gesamteindruck
+      options:
+        - "5 · sehr gut"
+        - "4 · gut"
+        - "3 · geht so"
+        - "2 · eher schlecht"
+        - "1 · schlecht"
+    validations:
+      required: true
+  - type: dropdown
+    id: einstieg
+    attributes:
+      label: Einstieg (verstehst du ohne Hilfe, was zu tun ist?)
+      options: ["5 · sehr gut", "4 · gut", "3 · geht so", "2 · eher schlecht", "1 · schlecht", "nicht getestet"]
+  - type: dropdown
+    id: spielspass
+    attributes:
+      label: Spielspaß (willst du weiterspielen?)
+      options: ["5 · sehr gut", "4 · gut", "3 · geht so", "2 · eher schlecht", "1 · schlecht", "nicht getestet"]
+  - type: dropdown
+    id: stabilitaet
+    attributes:
+      label: Stabilität und Leistung (Abstürze, Ruckeln)
+      options: ["5 · sehr gut", "4 · gut", "3 · geht so", "2 · eher schlecht", "1 · schlecht", "nicht getestet"]
+  - type: dropdown
+    id: balancing
+    attributes:
+      label: Balancing (Wirtschaft, Forschungstempo, KI-Staaten, Krieg)
+      options: ["5 · sehr gut", "4 · gut", "3 · geht so", "2 · eher schlecht", "1 · schlecht", "nicht getestet"]
+  - type: dropdown
+    id: bedienung
+    attributes:
+      label: Bedienung und Lesbarkeit
+      options: ["5 · sehr gut", "4 · gut", "3 · geht so", "2 · eher schlecht", "1 · schlecht", "nicht getestet"]
+  - type: dropdown
+    id: optik
+    attributes:
+      label: Grafik, Musik und Klang
+      options: ["5 · sehr gut", "4 · gut", "3 · geht so", "2 · eher schlecht", "1 · schlecht", "nicht getestet"]
+  - type: dropdown
+    id: mehrspieler
+    attributes:
+      label: Mehrspieler
+      options: ["5 · sehr gut", "4 · gut", "3 · geht so", "2 · eher schlecht", "1 · schlecht", "nicht getestet"]
+  - type: textarea
+    id: top3
+    attributes:
+      label: Die drei Dinge, die dir am besten gefallen haben
+    validations:
+      required: true
+  - type: textarea
+    id: flop3
+    attributes:
+      label: Die drei Dinge, die dich am meisten gestört haben
+    validations:
+      required: true
+  - type: textarea
+    id: langeweile
+    attributes:
+      label: Wann hattest du nichts zu tun oder hast dich gelangweilt?
+      description: Spieljahr und Situation, wenn möglich
+  - type: textarea
+    id: gemeldet
+    attributes:
+      label: Mit F8 gemeldete Punkte
+      description: Links oder Nummern deiner Issues, damit wir sie zuordnen können
+  - type: textarea
+    id: sonst
+    attributes:
+      label: Sonst noch etwas?
