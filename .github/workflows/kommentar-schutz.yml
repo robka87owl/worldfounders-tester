@@ -1,0 +1,90 @@
+# Schutz vor Schadcode-Kommentaren in Tester-Meldungen.
+#
+# Hintergrund: Fremde Konten schreiben unter frische Fehlermeldungen scheinbar
+# hilfreiche Antworten ("bei mir lag es am Cache, führ einfach diesen Befehl
+# in PowerShell aus"). Der Befehl lädt Schadsoftware nach. Dieser Ablauf löscht
+# solche Kommentare sofort, markiert die Meldung mit "verdaechtig" und warnt
+# den Tester mit einem kurzen Hinweis.
+#
+# Geprüft wird nur, wer weder Robert noch Verfasser der Meldung ist. Robert und
+# der Tester selbst dürfen also weiter Befehle oder Pfade posten.
+#
+# Kopplung: Label "verdaechtig" wird auch von der Tester-Feedback-Automation
+# (worldfounders: tools/automation/tester-feedback.md) benutzt und dort gemeldet.
+
+name: Kommentar-Schutz
+
+on:
+  issue_comment:
+    types: [created, edited]
+
+permissions:
+  issues: write
+
+jobs:
+  pruefen:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Kommentar auf Schadcode-Muster prüfen
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const comment = context.payload.comment;
+            const issue = context.payload.issue;
+            const author = comment.user.login;
+
+            // Vertrauenswürdige Verfasser: Repo-Inhaber, Verfasser der Meldung, Bots von GitHub.
+            const vertraut = ['robka87owl', issue.user.login, 'github-actions[bot]'];
+            if (vertraut.includes(author)) {
+              core.info(`Kommentar von ${author} ist vertrauenswürdig, keine Prüfung.`);
+              return;
+            }
+
+            const text = comment.body || '';
+
+            // Muster, die in echten Tester-Antworten praktisch nie vorkommen,
+            // in Schadcode-Ködern aber fast immer: Befehle zum Herunterladen und
+            // Ausführen, Aufforderungen, eine Konsole zu öffnen, und Links auf
+            // Datei-Hoster oder ausführbare Dateien außerhalb von GitHub.
+            const muster = [
+              /\biex\b/i,
+              /\birm\b/i,
+              /invoke-(expression|webrequest|restmethod)/i,
+              /powershell/i,
+              /\bpwsh\b/i,
+              /\bmshta\b/i,
+              /\bcertutil\b/i,
+              /\bbitsadmin\b/i,
+              /\brundll32\b/i,
+              /\bregsvr32\b/i,
+              /-e(nc|ncodedcommand)?\s+[A-Za-z0-9+\/=]{20,}/i,
+              /\bcmd(\.exe)?\s+\/c\b/i,
+              /\b(curl|wget)\b[^\n]*\|\s*(ba|z)?sh\b/i,
+              /win\s*\+\s*[rx]\b/i,
+              /https?:\/\/(?![^\s\/]*\b(github\.com|githubusercontent\.com|robkas-playable\.com|itch\.io)\b)[^\s)]+\.(exe|msi|scr|bat|cmd|ps1|vbs|js|zip|rar|7z)\b/i,
+              /\b(mediafire\.com|mega\.nz|anonfiles|gofile\.io|pixeldrain|bit\.ly|tinyurl\.com|t\.me|discord\.gg\/(?!cDWyt3rHGZ))/i,
+            ];
+
+            const treffer = muster.filter(m => m.test(text)).map(m => m.source);
+            if (treffer.length === 0) {
+              core.info(`Kommentar von ${author} unauffällig.`);
+              return;
+            }
+
+            core.warning(`Verdächtiger Kommentar von ${author} in #${issue.number}, Muster: ${treffer.join(', ')}`);
+
+            // Text für Robert im Ablauf-Protokoll sichern, bevor der Kommentar verschwindet.
+            core.info('--- gelöschter Text ---\n' + text + '\n--- Ende ---');
+
+            const { owner, repo } = context.repo;
+            await github.rest.issues.deleteComment({ owner, repo, comment_id: comment.id });
+            await github.rest.issues.addLabels({ owner, repo, issue_number: issue.number, labels: ['verdaechtig'] });
+            await github.rest.issues.createComment({
+              owner, repo, issue_number: issue.number,
+              body: [
+                '⚠️ **Hinweis / Warning:** Hier wurde gerade ein Kommentar eines fremden Kontos automatisch entfernt, weil er einen Befehl zum Herunterladen und Ausführen von Programmen enthielt.',
+                'Bitte führe **niemals** Befehle aus Kommentaren aus (PowerShell, Eingabeaufforderung, Terminal) und lade keine Dateien von fremden Links. Lösungen kommen nur von @robka87owl oder über das Update im Spiel.',
+                '',
+                '_A comment from an unknown account was removed automatically because it asked you to run a download-and-execute command. Never run commands from comments; fixes only come from the developer or the in-game update._',
+              ].join('\n'),
+            });
