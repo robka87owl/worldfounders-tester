@@ -23,7 +23,7 @@ Rückmeldung. Dieses Repository enthält nur die Installationsdateien, keinen Qu
 <!-- Pflege: bei jeder neuen Spielversion prüfen (Liste „Neue Version“ in docs/architektur.md, Abschnitt 9, im Spiel-Repo). -->
 ## Was drin ist
 
-Stand der Testversion: **Prototyp 9 „Mehr Technik, mehr Spiel“ (Version 0.9)**. Die Versionsnummer jeder Testversion steht beim
+Stand der Testversion: **Prototyp 10 „Verstehen und Durchblick“ (Version 0.10)**. Die Versionsnummer jeder Testversion steht beim
 [Release](https://github.com/robka87owl/worldfounders-tester/releases/latest), was neu ist, zeigt das Spiel nach jedem
 Update unter **„Was ist neu“** (auch im Hauptmenü).
 
@@ -46,6 +46,9 @@ Update unter **„Was ist neu“** (auch im Hauptmenü).
   große Reiche.
 - **Ruhm:** Großbauten, die es auf der Welt nur einmal gibt, Naturwunder zum Entdecken, Ereignisketten, eine Chronik
   deines Landes, Rückblick alle zehn Jahre und Erfolge.
+- **Einstieg und Übersicht:** ein Ratgeber für die ersten 20 Spieljahre, ein Lexikon mit über 200 Begriffen (F1),
+  eine Warnleiste bei Hunger, Geldnot, Unruhen oder Seuchen, Tooltips, die erklären, woher eine Zahl kommt, und neue
+  Kartenmodi für Bevölkerung, Wohlstand, Stimmung, Handel und Wetter.
 - **Mehrspieler ohne Server:** bis zu acht Menschen im LAN oder per Direktverbindung, NPC-Staaten bleiben dabei.
 - **12 Sprachen** (außer Deutsch und Englisch als Community-Übersetzung), Musik und Klänge von Kowalski Special.
 
@@ -173,7 +176,8 @@ Download-Links gibt es nur hier auf GitHub. Schickt dir jemand per Discord-DM ei
 | Maus ziehen · Mausrad · Q/E | Globus drehen · zoomen |
 | Leertaste | Pause (im Mehrspieler: um eine Pause bitten) |
 | + / − | Spieltempo |
-| 1–4 | Kartenmodus (Gelände, Provinzen, Höhe, Temperatur) |
+| 1–9 | Kartenmodus (Gelände, Provinzen, Höhe, Temperatur, Bevölkerung, Wohlstand, Stimmung, Handel, Wetter) |
+| F1 | Lexikon |
 | F5 / F9 | Schnellspeichern / -laden |
 | **F8** | **Feedback** |
 | L | Tag und Nacht an/aus |
