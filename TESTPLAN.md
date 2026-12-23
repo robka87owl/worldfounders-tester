@@ -7,7 +7,7 @@ Forschung, Politik, Diplomatie und Krieg bis zum Partie-Ende 1950, zum Mehrspiel
 nicht alles an einem Tag schaffen. Hak ab, was du erledigt hast, und mach dort weiter, wo du aufgehört hast.
 
 <!-- Pflege: bei jeder neuen Spielversion prüfen (Liste „Neue Version“ in docs/architektur.md, Abschnitt 9, im Spiel-Repo). -->
-Stand: **Version 0.9** (Elektrizitätszeit, Ruhm, Mehrspieler ohne Server).
+Stand: **Version 0.11** (Seefahrt und Flotten).
 
 ## So meldest du
 
@@ -133,6 +133,9 @@ Achte auf: Handeln die NPC-Staaten nachvollziehbar? Wirst du mit Anfragen überh
 - [ ] Wehrverfassung festlegen, ein Heer aufstellen.
 - [ ] Mit der **rechten Maustaste** ein Ziel geben (eigene Region halten, feindliche besetzen).
 - [ ] Einen Krieg erklären oder einen erklärt bekommen, Regionen besetzen, Frieden verhandeln.
+- [ ] Am offenen Meer eine Werft bauen (oder den Statthalter bauen lassen) und die Flottenpolitik umstellen.
+- [ ] Eine Flotte anklicken und mit der **rechten Maustaste** aufs Meer schicken, danach zurück in den Hafen.
+- [ ] Im Krieg die Häfen des Gegners sperren oder ein Heer über das Meer schicken.
 - [ ] Rangliste ansehen.
 
 Achte auf: Ist klar, wer gewinnt und warum? Kann ein Krieg endlos laufen? Sind die Friedensbedingungen fair?

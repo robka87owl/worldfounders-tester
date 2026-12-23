@@ -7,7 +7,7 @@ diplomacy and war to the end of a campaign in 1950, multiplayer and uninstalling
 day. Tick off what you've done and pick up where you left off.
 
 <!-- Maintenance: check with every new game version (list "Neue Version" in docs/architektur.md, section 9, in the game repo). -->
-Current state: **version 0.9** (Electric Age, Fame, serverless multiplayer).
+Current state: **version 0.11** (seafaring and fleets).
 
 The game is developed in German; the English texts are the reference translation. Please report translation
 mistakes too. The download page and installation steps are in the [README](README.md) (German); the short version:
@@ -137,6 +137,9 @@ Watch for: Do NPC states act understandably? Are you flooded with requests?
 - [ ] Set the military constitution, raise an army.
 - [ ] Give it a target with the **right mouse button** (hold own region, occupy enemy region).
 - [ ] Declare war or have war declared on you, occupy regions, negotiate peace.
+- [ ] Build a shipyard on the open sea (or let the governor build it) and change the naval policy.
+- [ ] Click a fleet and send it out to sea with the **right mouse button**, then back to port.
+- [ ] In war, blockade the enemy's ports or send an army across the sea.
 - [ ] Look at the ranking.
 
 Watch for: Is it clear who wins and why? Can a war run forever? Are the peace terms fair?
