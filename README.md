@@ -23,7 +23,7 @@ Rückmeldung. Dieses Repository enthält nur die Installationsdateien, keinen Qu
 <!-- Pflege: bei jeder neuen Spielversion prüfen (Liste „Neue Version“ in docs/architektur.md, Abschnitt 9, im Spiel-Repo). -->
 ## Was drin ist
 
-Stand der Testversion: **Prototyp 10 „Verstehen und Durchblick“ (Version 0.10)**. Die Versionsnummer jeder Testversion steht beim
+Stand der Testversion: **Prototyp 11 „Seefahrt und Flotten“ (Version 0.11)**. Die Versionsnummer jeder Testversion steht beim
 [Release](https://github.com/robka87owl/worldfounders-tester/releases/latest), was neu ist, zeigt das Spiel nach jedem
 Update unter **„Was ist neu“** (auch im Hauptmenü).
 
@@ -33,7 +33,7 @@ Update unter **„Was ist neu“** (auch im Hauptmenü).
   Siedler ziehen von selbst los, du lenkst nur, wohin. Um wachsende Orte entstehen Umland und Dörfer.
 - **Wirtschaft:** Güterketten bis zu Stahl und Maschinen, Bauten mit Statthalter, Wegenetz von Pfaden bis zur
   Eisenbahn, Brücken, Fähren und Schiffe, Staatsfinanzen mit Unterhalt.
-- **Forschung und Epochen:** 125 Erkenntnisse in fünf Feldern, darunter Kriegswesen; Pionierzeit, Manufakturzeit,
+- **Forschung und Epochen:** 128 Erkenntnisse in fünf Feldern, darunter Kriegswesen; Pionierzeit, Manufakturzeit,
   Dampfzeit und Elektrizitätszeit.
 - **Politik und Gesellschaft:** Bevölkerungsgruppen mit Forderungen, Gesetze, Verfassungen, Gliedstaaten,
   Gesundheit und Seuchen.
@@ -41,6 +41,8 @@ Update unter **„Was ist neu“** (auch im Hauptmenü).
   Staatenbünde.
 - **Heer und Krieg:** Soldaten aus der Bevölkerung, Wehrverfassung, Krieg mit Kriegszielen, Besetzung, Frieden;
   Punktestand und wählbares Partie-Ende.
+- **Seefahrt und Flotten:** Werften bauen Handels- und Kriegsschiffe nach deiner Flottenpolitik; Flotten halten Seegebiete,
+  sperren feindliche Häfen, schlagen Seeschlachten und decken Landungen auf anderen Kontinenten.
 - **Entscheidungen:** Lagen wie Seuche, Hungersnot, Flüchtlinge oder Tributforderung mit drei Antworten, die alle
   etwas kosten; Staatsvorhaben für 25 Jahre, Wettläufe gegen die anderen Staaten und eine Verwaltungsgrenze für
   große Reiche.
@@ -172,7 +174,7 @@ Download-Links gibt es nur hier auf GitHub. Schickt dir jemand per Discord-DM ei
 | Taste | Funktion |
 |---|---|
 | Linke Maustaste | auswählen |
-| Rechte Maustaste | ausgewähltem Heer ein Ziel geben (eigene Region halten, feindliche besetzen) |
+| Rechte Maustaste | ausgewähltem Heer ein Ziel geben (eigene Region halten, feindliche besetzen), ausgewählter Flotte ein Seegebiet (Rechtsklick auf Land: zurück in den Hafen) |
 | Maus ziehen · Mausrad · Q/E | Globus drehen · zoomen |
 | Leertaste | Pause (im Mehrspieler: um eine Pause bitten) |
 | + / − | Spieltempo |
@@ -207,7 +209,7 @@ Download-Links gibt es nur hier auf GitHub. Schickt dir jemand per Discord-DM ei
 
 ## Bekannte Einschränkungen
 
-- Früher Prototyp: Flotten und Seekrieg, Mehrspieler über das Internet ohne Portweiterleitung (Steam-Lobby), der
+- Früher Prototyp: Mehrspieler über das Internet ohne Portweiterleitung (Steam-Lobby), der
   Zusammenschluss mehrerer Staaten zu einem Bundesstaat, Epochen nach der Elektrizitätszeit und die Raumfahrt fehlen noch.
 - Mehrspieler ist eine erste Fassung: Über das Internet braucht der Gastgeber eine Portweiterleitung (UDP 24650)
   oder ein virtuelles LAN-Programm; alle brauchen dieselbe Spielversion.
