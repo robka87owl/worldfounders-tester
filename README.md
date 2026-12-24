@@ -23,7 +23,7 @@ Rückmeldung. Dieses Repository enthält nur die Installationsdateien, keinen Qu
 <!-- Pflege: bei jeder neuen Spielversion prüfen (Liste „Neue Version“ in docs/architektur.md, Abschnitt 9, im Spiel-Repo). -->
 ## Was drin ist
 
-Stand der Testversion: **Prototyp 11 „Seefahrt und Flotten“ (Version 0.11)**. Die Versionsnummer jeder Testversion steht beim
+Stand der Testversion: **Prototyp 12 „Gesichter an der Staatsspitze“ (Version 0.12)**. Die Versionsnummer jeder Testversion steht beim
 [Release](https://github.com/robka87owl/worldfounders-tester/releases/latest), was neu ist, zeigt das Spiel nach jedem
 Update unter **„Was ist neu“** (auch im Hauptmenü).
 
@@ -37,6 +37,8 @@ Update unter **„Was ist neu“** (auch im Hauptmenü).
   Dampfzeit und Elektrizitätszeit.
 - **Politik und Gesellschaft:** Bevölkerungsgruppen mit Forderungen, Gesetze, Verfassungen, Gliedstaaten,
   Gesundheit und Seuchen.
+- **Staatsspitze:** Staatsoberhäupter mit Porträt, Eigenschaften und Lebenszeit, drei Minister, Nachfolge durch Wahl,
+  Erbfolge oder deine Entscheidung, Ahnengalerie mit Beinamen. Auch die Nachbarstaaten haben ein Gesicht.
 - **Andere Staaten:** bis zu sechs Siedlerstaaten, Verträge (bei kühler Beziehung gegen eine Gegenleistung), Handel,
   Staatenbünde.
 - **Heer und Krieg:** Soldaten aus der Bevölkerung, Wehrverfassung, Krieg mit Kriegszielen, Besetzung, Frieden;
