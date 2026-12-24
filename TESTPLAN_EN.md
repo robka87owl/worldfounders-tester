@@ -7,7 +7,7 @@ diplomacy and war to the end of a campaign in 1950, multiplayer and uninstalling
 day. Tick off what you've done and pick up where you left off.
 
 <!-- Maintenance: check with every new game version (list "Neue Version" in docs/architektur.md, section 9, in the game repo). -->
-Current state: **version 0.11** (seafaring and fleets).
+Current state: **version 0.12** (faces of power).
 
 The game is developed in German; the English texts are the reference translation. Please report translation
 mistakes too. The download page and installation steps are in the [README](README.md) (German); the short version:
@@ -120,9 +120,11 @@ Watch for: Is it too fast or too slow? Can you feel in the game what a discovery
 - [ ] Set up sub-states, watch the administration limit.
 - [ ] Health and epidemics: What happens in an epidemic, what helps?
 - [ ] Answer situations ("Situations & Projects" tab), pick a state project, follow the races.
+- [ ] Look at the head of state and the ministers in the "Government" tab, dismiss a minister.
+- [ ] Live through several successions; choose the second child in a monarchy and let the people vote in a republic.
 
 Watch for: Are the consequences of an answer clear? Is one answer always best? Do situations come too often or
-too rarely?
+too rarely? Do you notice who is in power?
 
 ## J · Diplomacy ("Diplomacy" window)
 

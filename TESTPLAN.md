@@ -7,7 +7,7 @@ Forschung, Politik, Diplomatie und Krieg bis zum Partie-Ende 1950, zum Mehrspiel
 nicht alles an einem Tag schaffen. Hak ab, was du erledigt hast, und mach dort weiter, wo du aufgehört hast.
 
 <!-- Pflege: bei jeder neuen Spielversion prüfen (Liste „Neue Version“ in docs/architektur.md, Abschnitt 9, im Spiel-Repo). -->
-Stand: **Version 0.11** (Seefahrt und Flotten).
+Stand: **Version 0.12** (Gesichter an der Staatsspitze).
 
 ## So meldest du
 
@@ -117,8 +117,11 @@ Achte auf: Geht es zu schnell oder zu langsam? Merkt man im Spiel, was eine Erke
 - [ ] Gliedstaaten einteilen, Verwaltungsgrenze beobachten.
 - [ ] Gesundheit und Seuchen: Was passiert bei einer Seuche, was hilft?
 - [ ] Lagen beantworten (Reiter „Lagen & Vorhaben“), ein Staatsvorhaben wählen, Wettläufe verfolgen.
+- [ ] Im Reiter „Regierung“ Staatsoberhaupt und Minister ansehen, einen Minister entlassen.
+- [ ] Mehrere Nachfolgen erleben, auch in einer Monarchie das zweite Kind wählen und in einer Republik wählen lassen.
 
 Achte auf: Sind die Folgen einer Antwort klar? Ist eine Antwort immer die beste? Kommen Lagen zu oft oder zu selten?
+Merkst du, wer gerade regiert?
 
 ## J · Diplomatie (Fenster „Diplomatie“)
 
