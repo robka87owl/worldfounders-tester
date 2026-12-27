@@ -23,7 +23,7 @@ Rückmeldung. Dieses Repository enthält nur die Installationsdateien, keinen Qu
 <!-- Pflege: bei jeder neuen Spielversion prüfen (Liste „Neue Version“ in docs/architektur.md, Abschnitt 9, im Spiel-Repo). -->
 ## Was drin ist
 
-Stand der Testversion: **Prototyp 12 „Gesichter an der Staatsspitze“ (Version 0.12)**. Die Versionsnummer jeder Testversion steht beim
+Stand der Testversion: **Prototyp 13 „Krisenzeiten“ (Version 0.13)**. Die Versionsnummer jeder Testversion steht beim
 [Release](https://github.com/robka87owl/worldfounders-tester/releases/latest), was neu ist, zeigt das Spiel nach jedem
 Update unter **„Was ist neu“** (auch im Hauptmenü).
 
@@ -45,6 +45,9 @@ Update unter **„Was ist neu“** (auch im Hauptmenü).
   Punktestand und wählbares Partie-Ende.
 - **Seefahrt und Flotten:** Werften bauen Handels- und Kriegsschiffe nach deiner Flottenpolitik; Flotten halten Seegebiete,
   sperren feindliche Häfen, schlagen Seeschlachten und decken Landungen auf anderen Kontinenten.
+- **Krisenzeiten:** Alle paar Jahrzehnte trifft eine Krise die ganze Welt (Kleine Eiszeit, Große Seuche,
+  Weltwirtschaftskrise). Sie kündigt sich an; Vorräte, Heilkunde, Rücklagen und dein Krisenkurs entscheiden, wie hart
+  es wird. Bei „Neues Spiel“ abschaltbar oder verschärfbar.
 - **Entscheidungen:** Lagen wie Seuche, Hungersnot, Flüchtlinge oder Tributforderung mit drei Antworten, die alle
   etwas kosten; Staatsvorhaben für 25 Jahre, Wettläufe gegen die anderen Staaten und eine Verwaltungsgrenze für
   große Reiche.

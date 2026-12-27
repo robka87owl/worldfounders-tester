@@ -7,7 +7,7 @@ diplomacy and war to the end of a campaign in 1950, multiplayer and uninstalling
 day. Tick off what you've done and pick up where you left off.
 
 <!-- Maintenance: check with every new game version (list "Neue Version" in docs/architektur.md, section 9, in the game repo). -->
-Current state: **version 0.12** (faces of power).
+Current state: **version 0.13** (world crises).
 
 The game is developed in German; the English texts are the reference translation. Please report translation
 mistakes too. The download page and installation steps are in the [README](README.md) (German); the short version:
@@ -62,7 +62,7 @@ Watch for: settings that are lost after a restart, texts that are untranslated o
 ## C · New game and world
 
 - [ ] Enter a seed, try "Random" and "Preview", look at all three world sizes.
-- [ ] Read the starting conditions (difficulty, settling pace, epidemics, warlikeness, game end, NPC states).
+- [ ] Read the starting conditions (difficulty, settling pace, epidemics, world crises, warlikeness, game end, NPC states).
       For your first game: **Normal**, **Medium**, game end **1950**, 3 to 4 NPC states.
 - [ ] Start the game and watch the loading screen.
 
@@ -122,9 +122,11 @@ Watch for: Is it too fast or too slow? Can you feel in the game what a discovery
 - [ ] Answer situations ("Situations & Projects" tab), pick a state project, follow the races.
 - [ ] Look at the head of state and the ministers in the "Government" tab, dismiss a minister.
 - [ ] Live through several successions; choose the second child in a monarchy and let the people vote in a republic.
+- [ ] Check in the "Crises" tab how well prepared you are, and do something to improve it.
+- [ ] Live through a world crisis (from about 1715 to 1740 at the earliest): read the omens, choose a crisis course, look at the verdict at the end.
 
 Watch for: Are the consequences of an answer clear? Is one answer always best? Do situations come too often or
-too rarely? Do you notice who is in power?
+too rarely? Do you notice who is in power? Is a crisis noticeable but survivable, and does preparing pay off?
 
 ## J · Diplomacy ("Diplomacy" window)
 
