@@ -7,7 +7,7 @@ Forschung, Politik, Diplomatie und Krieg bis zum Partie-Ende 1950, zum Mehrspiel
 nicht alles an einem Tag schaffen. Hak ab, was du erledigt hast, und mach dort weiter, wo du aufgehört hast.
 
 <!-- Pflege: bei jeder neuen Spielversion prüfen (Liste „Neue Version“ in docs/architektur.md, Abschnitt 9, im Spiel-Repo). -->
-Stand: **Version 0.12** (Gesichter an der Staatsspitze).
+Stand: **Version 0.13** (Krisenzeiten).
 
 ## So meldest du
 
@@ -59,7 +59,7 @@ Achte auf: Einstellungen, die nach einem Neustart nicht mehr stimmen, Texte, die
 ## C · Neues Spiel und Welt
 
 - [ ] Seed eingeben, „Zufall“ und „Ansehen“ ausprobieren, alle drei Weltgrößen ansehen.
-- [ ] Startbedingungen lesen (Schwierigkeit, Besiedlungstempo, Seuchen, Kriegslust, Partie-Ende, NPC-Staaten).
+- [ ] Startbedingungen lesen (Schwierigkeit, Besiedlungstempo, Seuchen, Krisenzeiten, Kriegslust, Partie-Ende, NPC-Staaten).
       Für die erste Partie: **Normal**, **Mittel**, Partie-Ende **1950**, 3 bis 4 NPC-Staaten.
 - [ ] „Partie beginnen“ und den Ladebildschirm beobachten.
 
@@ -119,9 +119,11 @@ Achte auf: Geht es zu schnell oder zu langsam? Merkt man im Spiel, was eine Erke
 - [ ] Lagen beantworten (Reiter „Lagen & Vorhaben“), ein Staatsvorhaben wählen, Wettläufe verfolgen.
 - [ ] Im Reiter „Regierung“ Staatsoberhaupt und Minister ansehen, einen Minister entlassen.
 - [ ] Mehrere Nachfolgen erleben, auch in einer Monarchie das zweite Kind wählen und in einer Republik wählen lassen.
+- [ ] Im Reiter „Krisen“ nachsehen, wie gut du gerüstet bist, und etwas für die Vorsorge tun.
+- [ ] Eine Krisenzeit erleben (frühestens um 1715 bis 1740): Vorboten lesen, einen Krisenkurs wählen, die Bilanz am Ende ansehen.
 
 Achte auf: Sind die Folgen einer Antwort klar? Ist eine Antwort immer die beste? Kommen Lagen zu oft oder zu selten?
-Merkst du, wer gerade regiert?
+Merkst du, wer gerade regiert? Ist eine Krise spürbar, aber zu überstehen, und zahlt sich Vorsorge aus?
 
 ## J · Diplomatie (Fenster „Diplomatie“)
 
